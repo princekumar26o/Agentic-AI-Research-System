@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Agentic Research Assistant
 
 A powerful AI-powered research automation system featuring a multi-agent architecture for comprehensive academic research and paper generation.
@@ -178,3 +179,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Developed by ThillaiC**
 
 
+=======
+# Agentic-AI-Research-System
+>>>>>>> f2c2d003854625b9c390f6f73680af19e72c81bc
