@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Agentic Research Assistant
 
 A powerful AI-powered research automation system featuring a multi-agent architecture for comprehensive academic research and paper generation.
@@ -40,8 +40,8 @@ agentic-research-assistant/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/thillai-c/agentic-research-assistant.git
-cd agentic-research-assistant
+git clone https://github.com/princekumar26o/Agentic-AI-Research-System
+cd Agentic AI Research System
 ```
 
 ### 2. Install Dependencies
