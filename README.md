@@ -163,22 +163,9 @@ The system tracks various performance indicators:
 - Local processing for sensitive research topics
 - Configurable privacy settings
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Support
-
 ### Common Issues
 - **API Key Errors**: Ensure your `.env` file contains valid API keys
 - **Dependency Issues**: Run `pip install -r requirements.txt`
 - **Port Conflicts**: Change port in launcher script if 8501 is busy
 
 ---
-
-**Developed by ThillaiC**
-
-
-=======
-# Agentic-AI-Research-System
->>>>>>> f2c2d003854625b9c390f6f73680af19e72c81bc
